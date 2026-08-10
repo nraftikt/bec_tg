@@ -1,0 +1,12 @@
+# Archivos temporales de Word/Office
+~$*.docx
+~$*.doc
+*.tmp
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+
+node_modules/
+*.log
